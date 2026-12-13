@@ -1,0 +1,10 @@
+gradio
+numpy
+opencv-python-headless
+pillow
+matplotlib
+scikit-image
+trimesh
+shapely
+mapbox_earcut
+plotly
